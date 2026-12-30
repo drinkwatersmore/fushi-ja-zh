@@ -17,7 +17,7 @@
 `term_bank_46.json` 采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。转载和改编请署名、注明修改、保持相同许可并限于非商业用途。
 
 - 360 条俚语选译及精简自 Wes Robertson（Scripting Japan）的 [Living Japanese Slang Dictionary](https://wesleycrobertson.wordpress.com/2022/06/19/living-japanese-slang-dictionary/)，使用 Selxo 转制的 [Yomitan 版本](https://github.com/TR-2012/yomitan-dictionaries)。对应词头清单见包内 `LICENSE-SPOKEN.txt`。
-- 部分词头对照 [日本語俗語辞書](https://zokugo-dict.com/) 核查写法，未复制其日语释义。日常对话、用法提示、示例和动词缩略形式另行整理。
+- 部分词头对照 [日本語俗語辞書](http://zokugo-dict.com/)（HTTP）核查写法，未复制其日语释义。日常对话、用法提示、示例和动词缩略形式另行整理。
 
 ## 校验工具
 

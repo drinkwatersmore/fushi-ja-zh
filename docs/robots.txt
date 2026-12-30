@@ -1,0 +1,5 @@
+# Effective only at the host root. See .github/PAGES.md.
+User-agent: *
+Allow: /fushi-ja-zh/
+
+Sitemap: https://drinkwatersmore.github.io/fushi-ja-zh/sitemap.xml

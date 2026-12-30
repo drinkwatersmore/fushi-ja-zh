@@ -1,0 +1,28 @@
+# 日中简明 · Japanese to Chinese Dictionary for Fushi & Yomitan
+
+> Look up Japanese words, grammar, slang and subtitle contractions in Simplified Chinese. This offline dictionary for Fushi and Yomitan has 359,633 records.
+
+359,633 records (358,038 main, 1,595 spoken) and 342,653 distinct headword spellings. Japanese to Simplified Chinese, Yomitan v3 ZIP. The main dictionary is CC BY-SA 4.0. The separate spoken supplement is CC BY-NC-SA 4.0. The combined ZIP is for noncommercial use only. No recordings. Some translations are machine-generated.
+
+## Verified release
+
+- [v1.0.0](https://github.com/drinkwatersmore/fushi-ja-zh/releases/tag/v1.0.0)
+- [Fushi-JA-ZH.zip](https://github.com/drinkwatersmore/fushi-ja-zh/releases/download/v1.0.0/Fushi-JA-ZH.zip) · 16,118,431 bytes
+- SHA-256 · 263f4e862cb329f7d626c8a9b2a5f28e535e4240c3317096b13f0072bfe4cdf9
+- [License](https://github.com/drinkwatersmore/fushi-ja-zh/blob/main/LICENSE.md)
+- [Repository](https://github.com/drinkwatersmore/fushi-ja-zh)
+
+## Documentation
+
+- [简体中文 · 首页](https://drinkwatersmore.github.io/fushi-ja-zh/)
+- [简体中文 · 下载](https://drinkwatersmore.github.io/fushi-ja-zh/download.html)
+- [简体中文 · 安装教程](https://drinkwatersmore.github.io/fushi-ja-zh/install.html)
+- [简体中文 · 常见问题](https://drinkwatersmore.github.io/fushi-ja-zh/faq.html)
+- [English · Overview](https://drinkwatersmore.github.io/fushi-ja-zh/en/)
+- [English · Download](https://drinkwatersmore.github.io/fushi-ja-zh/en/download.html)
+- [English · Setup](https://drinkwatersmore.github.io/fushi-ja-zh/en/install.html)
+- [English · FAQ](https://drinkwatersmore.github.io/fushi-ja-zh/en/faq.html)
+- [日本語 · 概要](https://drinkwatersmore.github.io/fushi-ja-zh/ja/)
+- [日本語 · ダウンロード](https://drinkwatersmore.github.io/fushi-ja-zh/ja/download.html)
+- [日本語 · 導入方法](https://drinkwatersmore.github.io/fushi-ja-zh/ja/install.html)
+- [日本語 · よくある質問](https://drinkwatersmore.github.io/fushi-ja-zh/ja/faq.html)
